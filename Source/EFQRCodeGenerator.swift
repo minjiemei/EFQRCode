@@ -858,7 +858,7 @@ public class EFQRCodeGenerator: NSObject {
     }
 
     /// Get QRCodes from pixels.
-    private func generateCodes() -> [[Bool]]? {
+    public func generateCodes() -> [[Bool]]? {
         if let tryImageCodes = imageCodes {
             return tryImageCodes
         }
